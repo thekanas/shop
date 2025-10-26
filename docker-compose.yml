@@ -140,6 +140,8 @@ services:
       EUREKA_CLIENT_REGISTER_WITH_EUREKA: "true"
       EUREKA_CLIENT_FETCH_REGISTRY: "true"
       EUREKA_INSTANCE_PREFER_IP_ADDRESS: "true"
+
+      discount-api.url: http://discount-api:8080
     depends_on:
 #      otel-collector:
 #        condition: service_started
